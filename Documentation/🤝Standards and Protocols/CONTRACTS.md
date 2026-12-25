@@ -79,3 +79,12 @@ The file is compiled into the binary (`SRC/src/lib.rs:37`).
 |---|---|---|
 | `APK_WIRELESS_IMPORT_DIR` | tests of `IMPORT.file.HTML` only: the folder that holds the importer under test | `IMPORT.file.HTML/Tests/conftest.py:20` |
 | `display.json` | softapp declaration: `name`, `category` `DATATYPE`, `entry`, `tech`, `requires` (plugin `wireless_ias`, service `broker`) | `display.json` |
+
+## Names in the source that are not contracts
+
+The source holds these names. Each one is not a contract, for the reason given.
+
+| Name | File and line | Why |
+|---|---|---|
+| `APK.audio/System/Protocols/wireless_test/Device/wireless_test_plan_` | `SRC/src/carriers.rs:257` | test value in unit test code: instance of pattern `APK.audio/System/Protocols/<token>/Device/{key}/{leaf}` |
+| `APK.audio/System/Protocols/wireless_ias/Device/wireless_ias_plan_` | `SRC/src/lib.rs:234` | test value in unit test code: instance of pattern `APK.audio/System/Protocols/<token>/Device/{key}/{leaf}` |

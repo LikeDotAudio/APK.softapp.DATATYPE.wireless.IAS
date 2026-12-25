@@ -72,3 +72,10 @@ The file is compiled into the binary (`SRC/src/lib.rs:37`).
 
 - MQTT, through the shared runner `apk-plugin-runner` and `apkaudio-contracts`, tag `sdk-v2.5` (`SRC/Cargo.toml:36`).
 - MHz frequencies; ITU band names VHF and UHF for the carrier `band` leaf.
+
+## Additions: test override and softapp declaration
+
+| Contract | Detail | Kept at |
+|---|---|---|
+| `APK_WIRELESS_IMPORT_DIR` | tests of `IMPORT.file.HTML` only: the folder that holds the importer under test | `IMPORT.file.HTML/Tests/conftest.py:20` |
+| `display.json` | softapp declaration: `name`, `category` `DATATYPE`, `entry`, `tech`, `requires` (plugin `wireless_ias`, service `broker`) | `display.json` |
